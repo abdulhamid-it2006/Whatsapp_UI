@@ -1,0 +1,362 @@
+* {
+    margin: 0px;
+    padding: 0px;
+}
+.navbar {
+    height: 120px;
+    background-color: #00796b;
+    position: relative;
+}
+#logo {
+display: inline-block;
+font-size: 30px;
+color: white;
+font-weight: 800px;
+position: absolute;
+top: 25px;
+left: 10px;
+}
+#search {
+    position: absolute;
+    top: 40px;
+    right: 16%;
+}
+#options {
+    position: absolute;
+    top: 40px;
+    right: 5%;
+}
+#camera {
+    position: absolute;
+    bottom: 15px;
+    left: 5px;
+}
+#chatbar {
+    display: inline-block;
+    height: 18px;
+    width: 80px;
+    background-color: #00796b;
+    color: white;
+position: absolute;
+bottom: 0%;
+left: 13%;
+border-bottom: 2px solid white;
+padding-bottom: 13px;
+text-align: center;
+font-size: 20px;
+}
+#statusbar {
+    display: inline-block;
+    height: 18px;
+    width: 80px;
+    background-color: #00796b;
+    color: white;
+position: absolute;
+bottom: 0px;
+right: 35%;
+padding-bottom: 17px;
+text-align: center;
+font-size: 20px;
+}
+#callbar {
+    display: inline-block;
+    height: 18px;
+    width: 80px;
+    background-color: #00796b;
+    color: white;
+position: absolute;
+bottom: 0px;
+right: 8%;
+padding-bottom: 17px;
+text-align: center;
+font-size: 20px;
+}
+.chats {
+    background-color: gray;
+    height: 300px;
+}
+/* Chats */
+.chats {
+    position: relative;
+    background-color: white;
+}
+#chat1 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;  
+}
+#chat2 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat3 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat4 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat5 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat6 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat7 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat8 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat9 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+#chat10 {
+    position: relative;
+    height: 20%;
+    width: 100%;
+    color: black;
+/* border-bottom: 2px solid gray; */
+}
+.pp1 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp2 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp3 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp4 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp5 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp6 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp7 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp8 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp9 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+.pp10 {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    position: absolute;
+    left: 12px;
+    top: 10px;
+}
+#chatname1 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname2 {
+    position: absolute;
+    top: 20%;
+    left: 18%;    
+}
+#chatname3 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname4 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname5 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname6 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname7 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname8 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname9 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatname10 {
+    position: absolute;
+    top: 20%;
+    left: 18%;
+}
+#chatmessage1 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage2 {
+    position: absolute;
+    top: 57%;
+    left: 18%;
+    color: #9e9e9e;
+    font-size: 11px;
+}
+#chatmessage3 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+    d
+}
+#chatmessage4 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage5 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage6 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage7 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage8 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage9 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#chatmessage10 {
+    position: absolute;
+    top: 50%;
+    left: 18%;
+    color: #9e9e9e;
+}
+#unread {
+    position: absolute;
+    top: 65%;
+    right: 7.5%;
+}
+.msgtime {
+    position: absolute;
+    top: 20%;
+    right: 5%;
+    font-size: 12px;
+color: #66bb6a;
+}
+.msgtimeread {
+    position: absolute;
+    top: 20%;
+    right: 5%;
+    font-size: 12px;
+color: #9e9e9e;
+}
